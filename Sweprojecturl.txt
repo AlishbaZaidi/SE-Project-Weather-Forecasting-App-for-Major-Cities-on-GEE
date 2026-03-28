@@ -1,0 +1,2 @@
+URL:
+'https://ee-alishbazaidi8.projects.earthengine.app/view/weather-forecast-system-asia'
